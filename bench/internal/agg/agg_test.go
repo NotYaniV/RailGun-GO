@@ -4,8 +4,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/NotYaniV/RailGun/bench/internal/result"
-	"github.com/NotYaniV/RailGun/bench/internal/wrk"
+	"github.com/NotYaniV/railgun-go/bench/internal/result"
+	"github.com/NotYaniV/railgun-go/bench/internal/wrk"
 )
 
 func runs(arm string, p999 ...time.Duration) []result.Run {

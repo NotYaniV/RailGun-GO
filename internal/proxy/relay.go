@@ -6,10 +6,10 @@ import (
 	"net"
 	"time"
 
-	"github.com/NotYaniV/RailGun/internal/config"
-	"github.com/NotYaniV/RailGun/internal/httpx"
-	"github.com/NotYaniV/RailGun/internal/metrics"
-	"github.com/NotYaniV/RailGun/internal/upstream"
+	"github.com/NotYaniV/railgun-go/internal/config"
+	"github.com/NotYaniV/railgun-go/internal/httpx"
+	"github.com/NotYaniV/railgun-go/internal/metrics"
+	"github.com/NotYaniV/railgun-go/internal/upstream"
 )
 
 // A note on the userspace-bytes-copied counter, because the number it produces

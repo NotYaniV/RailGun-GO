@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/NotYaniV/RailGun/internal/config"
-	"github.com/NotYaniV/RailGun/internal/proxy"
+	"github.com/NotYaniV/railgun-go/internal/config"
+	"github.com/NotYaniV/railgun-go/internal/proxy"
 )
 
 // treacherousOrigin serves one request per connection and then closes, while

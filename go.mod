@@ -1,4 +1,4 @@
-module github.com/NotYaniV/RailGun
+module github.com/NotYaniV/railgun-go
 
 go 1.25.7
 

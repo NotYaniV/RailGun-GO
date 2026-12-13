@@ -18,14 +18,14 @@ import (
 	"strings"
 	"time"
 
-	"github.com/NotYaniV/RailGun/bench/internal/agg"
-	"github.com/NotYaniV/RailGun/bench/internal/perf"
-	"github.com/NotYaniV/RailGun/bench/internal/proc"
-	"github.com/NotYaniV/RailGun/bench/internal/report"
-	"github.com/NotYaniV/RailGun/bench/internal/result"
-	"github.com/NotYaniV/RailGun/bench/internal/spliceguard"
-	"github.com/NotYaniV/RailGun/bench/internal/workload"
-	"github.com/NotYaniV/RailGun/bench/internal/wrk"
+	"github.com/NotYaniV/railgun-go/bench/internal/agg"
+	"github.com/NotYaniV/railgun-go/bench/internal/perf"
+	"github.com/NotYaniV/railgun-go/bench/internal/proc"
+	"github.com/NotYaniV/railgun-go/bench/internal/report"
+	"github.com/NotYaniV/railgun-go/bench/internal/result"
+	"github.com/NotYaniV/railgun-go/bench/internal/spliceguard"
+	"github.com/NotYaniV/railgun-go/bench/internal/workload"
+	"github.com/NotYaniV/railgun-go/bench/internal/wrk"
 )
 
 func main() {

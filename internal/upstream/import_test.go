@@ -37,7 +37,7 @@ func TestNoIODependency(t *testing.T) {
 		"golang.org/x/sys/unix",
 	}
 
-	out, err := exec.Command("go", "list", "-deps", "github.com/NotYaniV/RailGun/internal/upstream").Output()
+	out, err := exec.Command("go", "list", "-deps", "github.com/NotYaniV/railgun-go/internal/upstream").Output()
 	if err != nil {
 		t.Fatalf("go list -deps: %v", err)
 	}

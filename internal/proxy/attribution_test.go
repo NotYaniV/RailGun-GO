@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/NotYaniV/RailGun/internal/metrics"
+	"github.com/NotYaniV/railgun-go/internal/metrics"
 )
 
 // TestClientFaultIsNotBlamedOnTheUpstream pins error attribution.

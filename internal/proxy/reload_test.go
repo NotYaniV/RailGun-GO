@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/NotYaniV/RailGun/internal/config"
-	"github.com/NotYaniV/RailGun/internal/proxy"
+	"github.com/NotYaniV/railgun-go/internal/config"
+	"github.com/NotYaniV/railgun-go/internal/proxy"
 )
 
 // namedOrigin serves a fixed body so a test can tell which upstream answered,

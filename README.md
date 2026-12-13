@@ -1,4 +1,4 @@
-# Railgun
+# railgun-go
 
 A performance research project asking whether a modern Linux-first HTTP reverse
 proxy can beat NGINX on requests/sec and p99 tail latency.

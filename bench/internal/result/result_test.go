@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/NotYaniV/RailGun/bench/internal/wrk"
+	"github.com/NotYaniV/railgun-go/bench/internal/wrk"
 )
 
 func sample() Run {

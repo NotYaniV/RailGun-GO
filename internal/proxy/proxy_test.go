@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/NotYaniV/RailGun/internal/config"
-	"github.com/NotYaniV/RailGun/internal/proxy"
+	"github.com/NotYaniV/railgun-go/internal/config"
+	"github.com/NotYaniV/railgun-go/internal/proxy"
 )
 
 // rig is a live origin plus a live proxy, wired over real sockets.

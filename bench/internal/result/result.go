@@ -11,7 +11,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/NotYaniV/RailGun/bench/internal/wrk"
+	"github.com/NotYaniV/railgun-go/bench/internal/wrk"
 )
 
 // Schema is bumped whenever Run's shape changes, so old result directories

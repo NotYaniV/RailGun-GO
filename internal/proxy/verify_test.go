@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/NotYaniV/RailGun/internal/proxy"
+	"github.com/NotYaniV/railgun-go/internal/proxy"
 )
 
 // lateOverrunOrigin answers each request correctly, then — after a delay long

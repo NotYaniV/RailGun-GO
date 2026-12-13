@@ -27,7 +27,7 @@ func TestNoIODependency(t *testing.T) {
 		"net/http",
 	}
 
-	out, err := exec.Command("go", "list", "-deps", "github.com/NotYaniV/RailGun/internal/httpx").Output()
+	out, err := exec.Command("go", "list", "-deps", "github.com/NotYaniV/railgun-go/internal/httpx").Output()
 	if err != nil {
 		t.Fatalf("go list -deps: %v", err)
 	}

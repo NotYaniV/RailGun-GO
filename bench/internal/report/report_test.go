@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/NotYaniV/RailGun/bench/internal/agg"
+	"github.com/NotYaniV/railgun-go/bench/internal/agg"
 )
 
 func TestRenderIncludesNoiseFloorAndVerdict(t *testing.T) {

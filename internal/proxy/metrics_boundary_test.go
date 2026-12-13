@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/NotYaniV/RailGun/internal/metrics"
-	"github.com/NotYaniV/RailGun/internal/proxy"
+	"github.com/NotYaniV/railgun-go/internal/metrics"
+	"github.com/NotYaniV/railgun-go/internal/proxy"
 )
 
 // The metrics package is thoroughly unit-tested in isolation: buckets,

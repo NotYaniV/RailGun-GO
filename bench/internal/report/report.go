@@ -6,7 +6,7 @@ import (
 	"io"
 	"time"
 
-	"github.com/NotYaniV/RailGun/bench/internal/agg"
+	"github.com/NotYaniV/railgun-go/bench/internal/agg"
 )
 
 // minRepeats mirrors spec §4.2. Reports built from fewer runs are still

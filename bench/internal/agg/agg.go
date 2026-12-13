@@ -6,8 +6,8 @@ import (
 	"sort"
 	"time"
 
-	"github.com/NotYaniV/RailGun/bench/internal/proc"
-	"github.com/NotYaniV/RailGun/bench/internal/result"
+	"github.com/NotYaniV/railgun-go/bench/internal/proc"
+	"github.com/NotYaniV/railgun-go/bench/internal/result"
 )
 
 type Summary struct {

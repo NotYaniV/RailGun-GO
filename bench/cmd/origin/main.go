@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/NotYaniV/RailGun/bench/internal/origin"
+	"github.com/NotYaniV/railgun-go/bench/internal/origin"
 )
 
 func main() {

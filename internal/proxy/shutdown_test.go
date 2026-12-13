@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/NotYaniV/RailGun/internal/config"
+	"github.com/NotYaniV/railgun-go/internal/config"
 )
 
 // Reproduces the shutdown sequence cmd/railgun/main.go actually performs:

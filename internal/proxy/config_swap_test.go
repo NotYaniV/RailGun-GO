@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/NotYaniV/RailGun/internal/config"
-	"github.com/NotYaniV/RailGun/internal/proxy"
+	"github.com/NotYaniV/railgun-go/internal/config"
+	"github.com/NotYaniV/railgun-go/internal/proxy"
 )
 
 // namedOrigin answers every request with a fixed body. gate, when non-nil, is

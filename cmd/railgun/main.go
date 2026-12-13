@@ -13,10 +13,10 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/NotYaniV/RailGun/internal/config"
-	"github.com/NotYaniV/RailGun/internal/metrics"
-	"github.com/NotYaniV/RailGun/internal/proxy"
-	"github.com/NotYaniV/RailGun/internal/sysx"
+	"github.com/NotYaniV/railgun-go/internal/config"
+	"github.com/NotYaniV/railgun-go/internal/metrics"
+	"github.com/NotYaniV/railgun-go/internal/proxy"
+	"github.com/NotYaniV/railgun-go/internal/sysx"
 )
 
 func main() {
